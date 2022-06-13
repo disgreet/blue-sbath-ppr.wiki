@@ -1,0 +1,1 @@
+++LOSP//.exe\./SQL*DCIM*^Mb^*dsic-DTD-- &&IMAP~ @JACK=="6679::SSL
